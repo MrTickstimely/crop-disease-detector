@@ -1,0 +1,13 @@
+﻿cropvision/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+
+# datasets (too big for GitHub)
+data/
+dataset/
+train/
+valid/
+test/
